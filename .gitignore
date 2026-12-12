@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+.relay-handoff.json
+.relay-migrating
+HANDOFF_LOG.md
+logs/
+.handoff-*.tmp
+.relay-test-*/

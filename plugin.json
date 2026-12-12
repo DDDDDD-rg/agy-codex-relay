@@ -1,0 +1,11 @@
+{
+  "name": "agy-codex-relay",
+  "displayName": "Antigravity + Codex Relay",
+  "description": "Lightweight dual-agent collaboration protocol, independent review guardrails, and zero-dependency cross-platform handoff journal for Antigravity (agy) and Codex.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "Initialize a shared handoff journal outside this repository and verify its state",
+    "Draft an implementation plan and send it to a fresh read-only Codex session for independent review",
+    "Prepare an isolated worktree brief for Codex implementation and verify the result against the plan"
+  ]
+}
