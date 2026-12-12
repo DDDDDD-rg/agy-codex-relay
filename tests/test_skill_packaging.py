@@ -67,7 +67,9 @@ class SkillPackagingTests(unittest.TestCase):
 
     def test_standalone_skill_copy_runs_without_repo(self):
         with tempfile.TemporaryDirectory(prefix="relay-pkg-") as tmp:
-            base = Path(tmp)
+            # Resolve OS temp dir (e.g. macOS /var -> /private/var) so the
+            # handoff root has a canonical, symlink-free ancestor path.
+            base = Path(tmp).resolve()
             copied_skill = base / "installed" / "agy-codex-relay"
             shutil.copytree(SKILL_DIR, copied_skill,
                             ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "*.pyo"))

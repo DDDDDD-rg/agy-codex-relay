@@ -67,3 +67,7 @@ process exit code `0` alone. Never pass `--dangerously-skip-permissions`.
   non-overwriting creation (`exclusive=True`).
 - Supported on trusted local filesystems (APFS, ext4, xfs). Do **not** place
   `HANDOFF_ROOT` on NFS/SMB shares or cloud-synced directories.
+- On macOS, `/var` and `/tmp` are system symlinks to `/private/var` and
+  `/private/tmp`. Because `handoff_write.py` rejects symlinks in ancestor
+  paths, use a real canonical path (such as `$HOME/.local/share/agy-codex-relay`
+  or `/private/tmp/...`) for `--root`.
