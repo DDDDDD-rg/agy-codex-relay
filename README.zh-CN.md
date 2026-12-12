@@ -1,5 +1,8 @@
 # agy-codex-relay（中文说明）
 
+[![Relay tests](https://github.com/DDDDDD-rg/agy-codex-relay/actions/workflows/ci.yml/badge.svg)](https://github.com/DDDDDD-rg/agy-codex-relay/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [English Documentation (README.md)](README.md)
 
 **面向 [Antigravity (`agy`)](https://antigravity.google) 与 OpenAI Codex (`codex`) 的轻量级双 Agent 协作协议与零依赖跨平台交接工具。**

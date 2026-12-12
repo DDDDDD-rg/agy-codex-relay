@@ -1,5 +1,8 @@
 # agy-codex-relay
 
+[![Relay tests](https://github.com/DDDDDD-rg/agy-codex-relay/actions/workflows/ci.yml/badge.svg)](https://github.com/DDDDDD-rg/agy-codex-relay/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [中文说明 (README.zh-CN.md)](README.zh-CN.md)
 
 **A lightweight dual-agent collaboration protocol and zero-dependency cross-platform handoff journal for [Antigravity (`agy`)](https://antigravity.google) and OpenAI Codex (`codex`).**

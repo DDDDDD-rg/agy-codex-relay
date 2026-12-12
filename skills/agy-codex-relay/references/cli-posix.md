@@ -2,9 +2,9 @@
 
 > **Verification status**:
 > - `scripts/handoff_write.py` (including POSIX `fcntl.flock` locking, `os.link`
->   exclusive publication, and crash-recovery tests) is targeted by the
->   automated CI matrix on `ubuntu-latest` and `macos-latest` (Python 3.10 and
->   3.13); live remote CI execution is completed before tagging a public release.
+>   exclusive publication, and crash-recovery tests) passed the 6-job GitHub
+>   Actions CI matrix across `ubuntu-latest`, `macos-latest`, and
+>   `windows-latest` on Python 3.10 and 3.13 (verified 2026-12-12).
 > - The Bash/Zsh CLI invocation templates below are derived from official
 >   `codex` / `agy` CLI flags and marked **Experimental** until live POSIX
 >   interop runs are verified by contributors.
